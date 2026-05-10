@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["count", "name", "country"],
+    "properties": {
+      "count": { "type": "integer" },
+      "name":  { "type": "string" },
+      "country": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["country_id", "probability"],
+          "properties": {
+            "country_id":  { "type": "string" },
+            "probability": { "type": "number" }
+          }
+        }
+      }
+    }
+  }
+}
